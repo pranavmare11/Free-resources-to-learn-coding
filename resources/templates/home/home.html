@@ -1,0 +1,192 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Learning Platforms</title>
+    <!-- Add our premium CSS file -->
+    <link rel="stylesheet" href="{% static 'css/home.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/nav.css' %}" />
+  </head>
+  <body>
+    <h1>Interactive Learning Platforms (Beginners)</h1>
+    <div class="search-container">
+      <input
+        type="text"
+        onkeyup="mysearch()"
+        id="searchInput"
+        placeholder="Search platforms..."
+      />
+      <button type="button" onclick="mysearch()" id="searchButton">
+        Search
+      </button>
+    </div>
+    <nav>
+      <div class="nav-bar">
+        <span class="logo">MyWebsite</span>
+        <button class="hamburger" id="btn">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+      <div class="menu" id="menu">
+        <a href="/">Home</a>
+        <a href="/ai/">AI</a>
+        <a href="/youtube/">Youtube</a>
+        <a href="/challange/">Challanges</a>
+      </div>
+    </nav>
+    <div id="container">
+      <div id="freeCodeCamp">
+        <a
+          href="https://www.freecodecamp.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/freecodecamp2.jpg' %}" alt="" />
+        </a>
+        <h2>freeCodeCamp</h2>
+      </div>
+      <div id="Codecademy">
+        <a
+          href="https://www.codecademy.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/codeacedamy.png' %}" alt="" />
+        </a>
+        <h2>Codecademy</h2>
+      </div>
+      <div id="Khan Academy">
+        <a
+          href="https://www.khanacademy.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/Khan Academy.jpg' %}" alt="" />
+        </a>
+        <h2>khan Academy</h2>
+      </div>
+      <div id="Code">
+        <a
+          href="https://code.org/en-US"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/code.png' %}" alt="" />
+        </a>
+        <h2>code</h2>
+      </div>
+      <div id="Grasshopper">
+        <a
+          href="https://grasshopper-yz.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/Grasshopper.png' %}" alt="" />
+        </a>
+        <h2>grasshopper</h2>
+      </div>
+      <div id="kaggle">
+        <a
+          href="https://www.kaggle.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/kaggle.jpg' %}" />
+        </a>
+        <h2>kaggle</h2>
+      </div>
+      <div id="mdn">
+        <a
+          href="https://developer.mozilla.org/en-US/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/mdn.png' %}" alt="" />
+        </a>
+        <h2>mdn</h2>
+      </div>
+      <div id="odin">
+        <a
+          href="https://www.theodinproject.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/odin.png' %}" alt="" />
+        </a>
+        <h2>odin</h2>
+      </div>
+      <div id="sololearn">
+        <a
+          href="https://www.sololearn.com/en/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/sololearn.jpg' %}" alt="" />
+        </a>
+        <h2>sololearn</h2>
+      </div>
+      <div id="w3school">
+        <a
+          href="https://www.w3schools.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/w3school.png' %}" alt="" />
+        </a>
+        <h2>w3school</h2>
+      </div>
+      <div id="github.png">
+        <a
+          href="https://learn.github.com/skills"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/github.png' %}" alt="" />
+        </a>
+        <h2>github</h2>
+      </div>
+      <div id="cs50x">
+        <a
+          href="https://www.edx.org/cs50"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/cs50x.jpg' %}" alt="" />
+        </a>
+        <h2>cs50x</h2>
+      </div>
+      <div id="datacamp">
+        <a
+          href="https://www.datacamp.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/datacamp.png' %}" alt="" />
+        </a>
+        <h2>datacamp</h2>
+      </div>
+      <div id="Python">
+        <a
+          href="https://www.learnpython.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="{% static 'images/learnpython.png' %}" alt="" />
+        </a>
+        <h2>python</h2>
+      </div>
+      <div id="geeksforgeeks">
+        <a href="https://www.geeksforgeeks.org/">
+          <img src="{% static 'images/geeksforgeeks.jpg'%}" alt="" />
+        </a>
+        <h2>geeksforgeeks</h2>
+      </div>
+    </div>
+  </body>
+  <script src="{% static 'javascript/home.js' %}"></script>
+  <!-- <script src="{% static 'javascript/nav.js' %}"></script> -->
+</html>

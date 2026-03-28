@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #09090b;
+    background-image: 
+        radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+        radial-gradient(at 50% 0%, hsla(225,39%,30%,0.2) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, hsla(339,49%,30%,0.2) 0, transparent 50%);
+    background-attachment: fixed;
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 2rem;
+}
+
+/* Stunning Title */
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 0 1rem;
+    background: linear-gradient(135deg, #ff0000, #ff4c4c, #ff9999);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(255,0,0,0.3));
+    max-width: 900px;
+    line-height: 1.2;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+/* Beautiful Search Functionality */
+#search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 4rem;
+    width: 100%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    padding: 0.75rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeInDown 0.8s ease-out 0.2s both;
+}
+
+#searchinput {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.8rem 1.5rem;
+    border-radius: 12px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#searchinput:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 76, 76, 0.5);
+    box-shadow: 0 0 15px rgba(255, 76, 76, 0.2);
+}
+
+#srarchbutton {
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+}
+
+#srarchbutton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
+    filter: brightness(1.1);
+}
+
+#srarchbutton:active {
+    transform: translateY(0);
+}
+
+/* Responsive Grid Layout */
+#container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+    width: 100%;
+    max-width: 1300px;
+    padding: 1rem;
+    animation: fadeIn 1s ease-out 0.2s both;
+}
+
+/* Premium Glassmorphism Cards */
+#container > div {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    overflow: hidden;
+    padding: 2rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+    position: relative;
+}
+
+/* Top internal highlight for 3D effect */
+#container > div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1;
+    pointer-events: none;
+    border-radius: 24px;
+}
+
+/* Micro-interaction Hover Effects */
+#container > div:hover {
+    transform: translateY(-12px) scale(1.03);
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 76, 76, 0.4);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 25px rgba(255, 0, 0, 0.15);
+}
+
+#container > div:hover::before {
+    opacity: 1;
+}
+
+/* Make link tag cover the entire card effectively */
+#container > div > a {
+    width: 100%;
+    display: block;
+    margin-bottom: 2rem;
+    z-index: 3;
+    position: relative;
+    text-align: center;
+}
+
+/* Card Images */
+#container > div img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 16px;
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 3;
+    position: relative;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05), 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#container > div:hover img {
+    transform: scale(1.08) rotate(-1deg);
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05), 0 10px 25px rgba(255,0,0,0.3);
+}
+
+/* Card Heading */
+#container > div > h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+}
+
+#container > div:hover > h2 {
+    color: #ff4c4c;
+}
+
+/* Load Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#container > div {
+    animation: fadeInUp 0.6s ease-out backwards;
+}
+
+/* Staggered animation delays for the cards */
+#container > div:nth-child(1) { animation-delay: 0.1s; }
+#container > div:nth-child(2) { animation-delay: 0.2s; }
+#container > div:nth-child(3) { animation-delay: 0.3s; }
+#container > div:nth-child(4) { animation-delay: 0.4s; }
+#container > div:nth-child(5) { animation-delay: 0.5s; }
+#container > div:nth-child(6) { animation-delay: 0.6s; }
+#container > div:nth-child(7) { animation-delay: 0.7s; }
+#container > div:nth-child(8) { animation-delay: 0.8s; }
+#container > div:nth-child(9) { animation-delay: 0.9s; }
+#container > div:nth-child(10) { animation-delay: 1.0s; }

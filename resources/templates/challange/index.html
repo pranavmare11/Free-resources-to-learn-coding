@@ -1,0 +1,88 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coding Challenges</title>
+    <!-- Premium Challange CSS Theme -->
+    <link rel="stylesheet" href="{% static 'css/challange.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/nav.css' %}" />
+  </head>
+  <body>
+    <h1>If You Want Some Coding Challanges</h1>
+    <div id="search">
+      <input
+        type="text"
+        placeholder="Search..."
+        id="searchinput"
+        onkeyup="mysearch()"
+      />
+      <button onkeyup="mysearch()" type="button" id="searchbutton">
+        Search
+      </button>
+    </div>
+    <nav>
+      <div class="nav-bar">
+        <span class="logo">MyWebsite</span>
+        <button class="hamburger" id="btn">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+      <div class="menu" id="menu">
+        <a href="/">Home</a>
+        <a href="/ai/">AI</a>
+        <a href="/youtube/">Youtube</a>
+        <a href="/challange/">Challanges</a>
+      </div>
+    </nav>
+    <div id="contanter">
+      <div id="hackerrank">
+        <a href="https://www.hackerrank.com/">
+          <img src="{% static 'images/hackerrank_logo.jpg' %}" alt="" />
+        </a>
+        <h2>hackerrank</h2>
+      </div>
+      <div id="Codewars">
+        <a href="https://www.codewars.com/">
+          <img src="{% static 'images/codewar.png'%}" alt="" />
+        </a>
+        <h2>codewars</h2>
+      </div>
+      <div id="leetcode">
+        <a href="https://leetcode.com/">
+          <img src="{% static 'images/leetcode.jpg'%}" alt="" />
+        </a>
+        <h2>leetcode</h2>
+      </div>
+      <div id="Exercism">
+        <a href="https://exercism.org/">
+          <img src="{% static 'images/exercism.png'%}" alt="" />
+        </a>
+        <h2>exercism</h2>
+      </div>
+      <div id="projecteuler">
+        <a href="https://projecteuler.net/">
+          <img src="{% static 'images/project-euler.png'%}" alt="" />
+        </a>
+        <h2>project-euler</h2>
+      </div>
+      <div id="codingame">
+        <a href="https://www.codingame.com/start/">
+          <img src="{% static 'images/codingame.webp'%}" alt="" />
+        </a>
+        <h2>codingame</h2>
+      </div>
+      <div id="adventofcode">
+        <a href="https://adventofcode.com/">
+          <img src="{% static 'images/adventofcode.png'%}" alt="" />
+        </a>
+        <h2>adventofcode</h2>
+      </div>
+    </div>
+  </body>
+  <script src="{% static 'javascript/challange.js' %}"></script>
+  <!-- <script src="{% static 'javascript/nav.js' %}"></script> -->
+</html>

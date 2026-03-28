@@ -1,0 +1,167 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Youtube Channals to Learn Coding</title>
+    <link rel="stylesheet" href="{% static 'css/youtube.css' %}">
+    <link rel="stylesheet" href="{% static 'css/nav.css' %}">
+    <style>
+        /* Modern Search Styling */
+        #search-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin: 0 auto 4rem auto;
+            width: 100%;
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            padding: 0.75rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            animation: fadeInDown 0.8s ease-out 0.2s both;
+        }
+
+        #searchinput {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.9rem 1.5rem;
+            border-radius: 14px;
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            outline: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        #searchinput:focus {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 0, 0, 0.5);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+        }
+
+        #searchinput::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        #srarchbutton {
+            background: linear-gradient(135deg, #ff0000, #cc0000);
+            color: #fff;
+            border: none;
+            padding: 0.9rem 2.2rem;
+            border-radius: 14px;
+            cursor: pointer;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+            font-family: 'Outfit', sans-serif;
+        }
+
+        #srarchbutton:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(255, 0, 0, 0.5);
+            filter: brightness(1.1);
+        }
+
+        #srarchbutton:active {
+            transform: translateY(-1px);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Here Are Some of The Youtube Channals Where You Can Learn Coding</h1>
+    <div id="search-container">
+        <input onkeyup="mysearch()" id="searchinput" type="text" placeholder="Search...">
+        <button onkeyup="mysearch()" id="srarchbutton" type="submit">
+            Search
+        </button>
+    </div>
+    <nav>
+      <div class="nav-bar">
+        <span class="logo">MyWebsite</span>
+        <button class="hamburger" id="btn">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+      <div class="menu" id="menu">
+        <a href="/">Home</a>
+        <a href="/ai/">AI</a>
+        <a href="/youtube/">Youtube</a>
+        <a href="/challange/">Challanges</a>
+      </div>
+    </nav>
+    <div id="container">
+        <div id="Bro Code">
+            <a href="https://www.youtube.com/@BroCodez">
+                <img src="{% static 'images/Youtube/Bro Code.jpg'%}" alt="">
+            </a>
+            <h2>bro code</h2>
+        </div>
+        <div id="Dave Gray">
+            <a href="https://www.youtube.com/@DaveGrayTeachesCode">
+                <img src="{% static 'images/Youtube/Dave Gray.jpg'%}" alt="">
+            </a>
+            <h2>dave gray</h2>
+        </div>
+        <div id="Fireship">
+            <a href="https://www.youtube.com/@Fireship">
+                <img src="{% static 'images/Youtube/Fireship.png'%}" alt="">
+            </a>
+            <h2>fireship</h2>
+        </div>
+        <div id="kevin-powell">
+            <a href="https://www.youtube.com/@KevinPowell">
+                <img src="{% static 'images/Youtube/kevin-powell.webp'%}" alt="">
+            </a>
+            <h2>kevin powell</h2>
+        </div>
+        <div id="Programming with Mosh">
+            <a href="https://www.youtube.com/@programmingwithmosh">
+                <img src="{% static 'images/Youtube/Mosh.png' %}" alt="">
+            </a>
+            <h2>programming with mosh</h2>
+        </div>
+        <div id="The Cherno">
+            <a href="https://www.youtube.com/@TheCherno">
+                <img src="{% static 'images/Youtube/The Cherno.jpg'%}" alt="">
+            </a>
+            <h2>the cherno</h2>
+        </div>
+        <div id="Theo - t3․gg">
+            <a href="https://www.youtube.com/@t3dotgg">
+                <img src="{% static 'images/Youtube/Theo - t3.jpg'%}" alt="">
+            </a>
+            <h2>theo - t3․gg</h2>
+        </div>
+        <div id="treversy media">
+            <a href="https://www.youtube.com/@TraversyMedia">
+                <img src="{% static 'images/Youtube/treversy media.jpg' %}" alt="">
+            </a>
+            <h2>traversy media</h2>
+        </div>
+        <div id="Web Dev Simplified">
+            <a href="https://www.youtube.com/@WebDevSimplified">
+                <img src="{% static 'images/Youtube/Web Dev Simplified.jpg'%}" alt="">
+            </a>
+            <h2>web dev simplified</h2>
+        </div>
+    </div>
+</body>
+<script src="{% static 'javascript/youtube.js' %}"></script>
+<!-- <script src="{% static 'javascript/nav.js' %}"></script> -->
+</html>

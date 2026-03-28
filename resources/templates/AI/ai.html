@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools</title>
+    <link rel="stylesheet" href="{% static 'css/ai.css' %}?v=2">
+    <link rel="stylesheet" href="{% static 'css/nav.css' %}">
+</head>
+<body>
+    <h1>Here You Will Find Best Ai to Boost Your Learning</h1>
+    <div id="search-container">
+        <input onkeyup="mysearch()" type="text" placeholder="Search AI tools..." id="searchinput" autocomplete="off">
+        <button onclick="mysearch()" id="searchbutton">Search</button>
+    </div>
+    <nav>
+      <div class="nav-bar">
+        <span class="logo">MyWebsite</span>
+        <button class="hamburger" id="btn">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+      <div class="menu" id="menu">
+        <a href="/">Home</a>
+        <a href="/ai/">AI</a>
+        <a href="/youtube/">Youtube</a>
+        <a href="/challange/">Challanges</a>
+      </div>
+    </nav>
+    <div id="container">
+        <div id="chatgpt">
+            <a href="https://chatgpt.com/">
+                <img src="{% static 'images/ChatGPT-Logo.png' %}" alt="">
+            </a>
+            <h2>chatgpt</h2>
+        </div>
+        <div id="claude">
+            <a href="https://claude.ai/">
+                <img src="{% static 'images/claude-logo.png'%}" alt="">
+            </a>
+            <h2>claude</h2>
+        </div>
+        <div id="gemini">
+            <a href="https://gemini.google.com/">
+                <img src="{% static 'images/gemini.png'%}" alt="">
+            </a>
+            <h2>gemini</h2>
+        </div>
+        <div id="githubco">
+            <a href="https://github.com/features/copilot">
+                <img src="{% static 'images/githubco.jpg'%}" alt="">
+            </a>
+            <h2>github copilot</h2>
+        </div>
+        <div id="cursor">
+            <a href="https://cursor.com/">
+                <img src="{% static 'images/cursor.svg'%}" alt="">
+            </a>
+            <h2>cursor</h2>
+        </div>
+        <div id="windsurf">
+            <a href="https://windsurf.com/">
+                <img src="{% static 'images/windsurf.png'%}" alt="">
+            </a>
+            <h2>windsurf</h2>
+        </div>
+        <div id="Tabby">
+            <a href="https://www.tabby.ai/">
+                <img src="{% static 'images/Tabby.png'%}" alt="">
+            </a>
+            <h2>tabby</h2>
+        </div>
+        <div id="continue">
+            <a href="https://www.continue.dev/">
+                <img src="{% static 'images/continue.png'%}" alt="">
+            </a>
+            <h2>continue</h2>
+        </div>
+        <div id="replit">
+            <a href="https://replit.com/">
+                <img src="{% static 'images/replit-gost-writer.png' %}" alt="">
+            </a>
+            <h2>replit</h2>
+        </div>
+        <div id="cline">
+            <a href="https://cline.bot/">
+                <img src="{% static 'images/cline.png' %}" alt="">
+            </a>
+            <h2>cline</h2>
+        </div>
+        <div id="tabnine">
+            <a href="https://www.tabnine.com/">
+                <img src="{% static 'images/tabnine.png' %}" alt="">
+            </a>
+            <h2>tabnine</h2>
+        </div>
+    </div>
+</body>
+<script src="{% static 'javascript/ai.js' %}?v=2"></script>
+<!-- <script src="{% static 'javascript/nav.js' %}"></script> -->
+</html>
